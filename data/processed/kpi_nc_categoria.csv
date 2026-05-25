@@ -1,0 +1,11 @@
+nc_category,total_ncs,rpn_promedio,rpn_maximo,capas_requeridas,pct_capa
+Documentation Gap,30,196.8,648,17,56.7
+Biocompatibility Issue,29,179.3,567,18,62.1
+Dimensional Out of Spec,35,175.9,720,23,65.7
+Packaging Defect,26,173.0,720,17,65.4
+Surface Defect,35,169.6,800,20,57.1
+Sterility Failure,33,159.8,648,28,84.8
+Labeling Error,20,153.7,576,12,60.0
+Test Failure,29,142.3,630,25,86.2
+Process Deviation,39,139.5,600,23,59.0
+Supplier Deviation,24,138.7,800,14,58.3

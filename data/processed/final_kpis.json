@@ -1,0 +1,14 @@
+{
+  "total_ncs": 300,
+  "critical_ncs": 21,
+  "high_rpn_ncs": 89,
+  "avg_rpn": 163.1,
+  "max_rpn": 800,
+  "total_capas": 180,
+  "capa_closure_rate_pct": 43.9,
+  "capa_effectiveness_pct": 50.0,
+  "overdue_capas": 15,
+  "test_pass_rate_pct": 49.2,
+  "dq_score_pct": 85.0,
+  "critical_findings": 2
+}

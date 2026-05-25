@@ -1,0 +1,11 @@
+nc_category,Critical,High,Medium,Low,Total,RPN_avg
+Documentation Gap,4,6,4,16,30,196.8
+Biocompatibility Issue,1,10,2,16,29,179.3
+Dimensional Out of Spec,2,10,8,15,35,175.9
+Packaging Defect,2,5,6,13,26,173.0
+Surface Defect,1,12,7,15,35,169.6
+Sterility Failure,4,5,7,17,33,159.8
+Labeling Error,3,2,1,14,20,153.6
+Test Failure,1,8,3,17,29,142.3
+Process Deviation,2,6,13,18,39,139.5
+Supplier Deviation,1,4,6,13,24,138.7

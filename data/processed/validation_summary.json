@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-05-21T16:34:54.297714",
+  "total_checks": 20,
+  "passed": 17,
+  "failed": 3,
+  "critical_failures": 2,
+  "dq_score": 85.0,
+  "standard": "ISO 13485 / 21 CFR Part 820"
+}

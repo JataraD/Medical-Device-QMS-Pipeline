@@ -1,0 +1,21 @@
+check_id,rule,description,status,critical,details,standard
+CHK001,NC001 — NC ID completeness,Every nonconformance record must have a unique NC ID,PASS,True,0 records missing NC ID,ISO 13485 / 21 CFR Part 820
+CHK002,NC002 — NC Date completeness,All NCs must have a recorded detection date,PASS,True,0 records missing date,ISO 13485 / 21 CFR Part 820
+CHK003,NC003 — NC Category completeness,All NCs must be categorized per QMS taxonomy,PASS,False,0 uncategorized NCs,ISO 13485 / 21 CFR Part 820
+CHK004,CAPA001 — CAPA ID completeness,Every CAPA must have a unique identifier,PASS,True,0 CAPAs missing ID,ISO 13485 / 21 CFR Part 820
+CHK005,CAPA002 — CAPA Owner assignment,Every CAPA must be assigned to a responsible owner,PASS,True,0 CAPAs without owner,ISO 13485 / 21 CFR Part 820
+CHK006,RISK001 — Severity range,Severity scores must be between 1 and 10 (ISO 14971),PASS,True,0 records out of range [1-10],ISO 13485 / 21 CFR Part 820
+CHK007,RISK002 — Occurrence range,Occurrence scores must be between 1 and 10 (FMEA standard),PASS,True,0 records out of range [1-10],ISO 13485 / 21 CFR Part 820
+CHK008,RISK003 — Detection range,Detection scores must be between 1 and 10 (FMEA standard),PASS,True,0 records out of range [1-10],ISO 13485 / 21 CFR Part 820
+CHK009,RISK004 — RPN calculation integrity,RPN must equal Severity × Occurrence × Detection,PASS,True,0 RPN values incorrectly calculated,ISO 13485 / 21 CFR Part 820
+CHK010,RISK005 — High RPN CAPA requirement,All NCs with RPN ≥ 200 must require a CAPA (ISO 14971),FAIL,True,33 high-RPN NCs without CAPA requirement,ISO 13485 / 21 CFR Part 820
+CHK011,RI001 — CAPA-NC referential integrity,Every CAPA must reference a valid NC record,PASS,True,0 CAPAs reference non-existent NCs,ISO 13485 / 21 CFR Part 820
+CHK012,RI002 — Test-Lot referential integrity,All test results must reference a valid production lot,PASS,True,0 test results reference invalid lots,ISO 13485 / 21 CFR Part 820
+CHK013,RI003 — NC-Lot referential integrity,All NCs must reference a valid production lot,PASS,True,0 NCs reference invalid lots,ISO 13485 / 21 CFR Part 820
+CHK014,GMP001 — Sterility CAPA mandatory,100% of Sterility Failures must have CAPA (21 CFR 820.100),FAIL,True,5 sterility failures without CAPA,ISO 13485 / 21 CFR Part 820
+CHK015,GMP002 — Biocompatibility CAPA mandatory,Biocompatibility issues must always require CAPA (ISO 10993),FAIL,False,11 biocompatibility issues without CAPA,ISO 13485 / 21 CFR Part 820
+CHK016,CAPA003 — CAPA overdue rate,Overdue CAPAs must be < 10% of total open CAPAs,PASS,False,15 CAPAs overdue (8.3% of total),ISO 13485 / 21 CFR Part 820
+CHK017,CAPA004 — CAPA closure time,Closed CAPAs should be resolved within 90 days,PASS,False,10 CAPAs closed after 90 days (12.7%),ISO 13485 / 21 CFR Part 820
+CHK018,TEST001 — Test specifications completeness,All test results must have defined acceptance criteria,PASS,True,0 tests without acceptance criteria,ISO 13485 / 21 CFR Part 820
+CHK019,TEST002 — Pass/Fail calculation integrity,Pass/Fail status must be consistent with spec limits,PASS,True,0 incorrect Pass/Fail assignments,ISO 13485 / 21 CFR Part 820
+CHK020,SUP001 — Supplier audit score range,Supplier audit scores must be between 0 and 100,PASS,False,0 invalid audit scores,ISO 13485 / 21 CFR Part 820

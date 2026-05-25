@@ -1,0 +1,13 @@
+product_family,device_class,total_ncs,rpn_promedio,rpn_maximo,ncs_criticas,pct_capa_required
+Total Knee System,Class II,26,224.4,648,10,73.1
+Bone Cement,Class II,45,214.6,800,22,57.8
+Total Hip System,Class III,4,207.8,630,2,75.0
+Shoulder Implant,Class III,22,170.5,560,9,63.6
+Bone Cement,Class III,29,167.1,480,9,65.5
+Trauma Plate,Class II,29,156.3,720,9,72.4
+Spinal Fixation,Class III,9,153.9,432,2,66.7
+Total Hip System,Class II,18,151.1,800,6,72.2
+Trauma Plate,Class III,9,147.2,720,3,66.7
+Spinal Fixation,Class II,36,133.3,504,7,55.6
+Shoulder Implant,Class II,58,127.4,648,17,69.0
+Total Knee System,Class III,15,124.7,441,3,66.7
